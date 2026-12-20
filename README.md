@@ -1,4 +1,4 @@
-This is a fork of CharlesPikachu's MusicDL, which aims to fix some of the broken downloaders (specifically the English ones). [The original version is available here.](https://github.com/CharlesPikachu/musicdl)
+This is a fork of CharlesPikachu's MusicDL, which aims to fix some of the broken downloaders (specifically the English ones). [The original version is available here.](https://github.com/CharlesPikachu/musicdl) This has been fixed namely for the Audius downloader, which is used in my other [project called TuneHarbor.](https://github.com/RealHumanBeing123/MusicDownloader)
 
 # 🎵 Introduction
 
