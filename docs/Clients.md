@@ -1067,6 +1067,8 @@ AudiusMusicClient works out of the box and requires no external command-line dep
 
   `musicdl -p "https://audius.co/shakdiselekta/playlist/selekta-vs-rvssian-songs-of-flesh-fire" -m AudiusMusicClient -i "{'AudiusMusicClient': {'default_parse_cookies': 'YOUR_COOKIES'}}"`
 
+- `-p` accepts any Audius link: a single track (`https://audius.co/<artist>/<track>`), a playlist or album (`https://audius.co/<artist>/playlist/<name>`), or an artist page (`https://audius.co/<artist>`, downloads all of the artist's tracks). Tracks that are gated behind a purchase or follow are skipped with a warning.
+
 (2) Invoke It in Python
 
 - Basic usage for song search and download, without login cookies:
